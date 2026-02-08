@@ -1,0 +1,63 @@
+body{
+    font-family: cursive;
+    text-align: center;
+    color: white;
+    align-items: center;
+}
+
+hr{
+    width: 500px;
+}
+
+#header{
+    font-size: 45px;
+    font-weight: bold;
+    color: rebeccapurple;
+}
+
+#board{
+    position: relative;
+    top: 2in;
+    left: 8in;
+    height: 400px;
+    width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile{
+    border: 2px solid rgb(38, 34, 34);
+    height: 70px;
+    width: 70px;
+    margin: 8px;
+
+    color: black;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.correct{
+    background-color: green;
+    color: gold;
+    border-color: aliceblue;
+}
+
+.present{
+    background-color: yellow;
+    color: brown;
+    border-color: black;
+}
+
+.absent{
+    background-color: gray;
+    color: white;
+    border-color: red;
+}
+
+
+#answer{
+    position: relative;
+    bottom: 500px;
+}
